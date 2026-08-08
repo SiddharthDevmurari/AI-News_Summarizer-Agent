@@ -1,0 +1,64 @@
+# ============================
+# Core AI Framework
+# ============================
+langgraph
+langchain
+langchain-core
+langchain-community
+
+
+
+# ============================
+# LLM Providers
+# Install only what you need
+# ============================
+langchain-google-genai
+langchain-openai
+langchain-groq
+langchain-tavily
+
+# ============================
+# Embeddings & Vector Stores
+# ============================
+faiss-cpu
+chromadb
+
+# ============================
+# Document Processing
+# ============================
+pypdf
+beautifulsoup4
+lxml
+tiktoken
+
+# ============================
+# Environment Variables
+# ============================
+python-dotenv
+
+# ============================
+# API & Web Apps
+# ============================
+fastapi
+uvicorn
+streamlit
+
+# ============================
+# Data Science
+# ============================
+numpy
+pandas
+scikit-learn
+
+# ============================
+# Utilities
+# ============================
+pydantic
+tqdm
+requests
+
+# ============================
+# Jupyter Notebook
+# ============================
+ipykernel
+jupyter
